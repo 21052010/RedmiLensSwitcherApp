@@ -1,4 +1,3 @@
-
 package com.redmi.lenswitcher
 
 import android.app.Activity
@@ -39,6 +38,12 @@ class MainActivity : Activity() {
             gravity = Gravity.CENTER
         }
 
+        layout.addView(title)
+        layout.addView(status)
+
+        setContentView(layout)
+    }
+}
         layout.addView(title)
         layout.addView(status)
 
