@@ -1,3 +1,4 @@
+
 package com.redmi.lenswitcher
 
 import android.app.Activity
@@ -32,18 +33,21 @@ class MainActivity : Activity() {
         }
 
         val status = TextView(this).apply {
-            text = "\nProject berhasil dijalankan!\n\nCamera engine sedang dipersiapkan."
+            text = """
+                
+                PROJECT INITIALIZED
+                
+                Camera engine: Preparing
+                
+                Device: Redmi Note 10 Pro
+                
+                Version: 1.0
+            """.trimIndent()
             textSize = 16f
             setTextColor(0xFFBBBBBB.toInt())
             gravity = Gravity.CENTER
         }
 
-        layout.addView(title)
-        layout.addView(status)
-
-        setContentView(layout)
-    }
-}
         layout.addView(title)
         layout.addView(status)
 
